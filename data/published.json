@@ -856,5 +856,59 @@
     "format": "map: 'Every type of X explained' — 6-8 items in a sensible order, each with the ONE number that matters (cost, return, risk, limit), ending with which one a beginner should start with",
     "parent": "k57_IrCqarA",
     "recorded_at": "2026-11-26T16:02:24.207948+00:00"
+  },
+  {
+    "kind": "long",
+    "video_id": "cnq6gyNpsCk",
+    "title": "Every Type of Step from Saving to Investing Explained for Beginners",
+    "topic": "The 7 steps from saving to investing, in order",
+    "category": "income_and_career",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "duration": 507.109,
+    "source": "map",
+    "headline": "",
+    "query": "",
+    "topic_kind": "map",
+    "recorded_at": "2026-11-30T17:41:28.348660+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "EP-o81TTNCY",
+    "title": "Investing before $1,000 savings is a disaster",
+    "topic": "The 7 steps from saving to investing, in order",
+    "category": "income_and_career",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "parent": "cnq6gyNpsCk",
+    "recorded_at": "2026-11-30T17:41:31.508033+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "IPEIsKxNtNo",
+    "title": "Credit card debt beats index fund returns",
+    "topic": "The 7 steps from saving to investing, in order",
+    "category": "income_and_career",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "parent": "cnq6gyNpsCk",
+    "recorded_at": "2026-11-30T17:41:34.511985+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "Wblh4DRNbks",
+    "title": "Employer match is 100% free money",
+    "topic": "The 7 steps from saving to investing, in order",
+    "category": "income_and_career",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "parent": "cnq6gyNpsCk",
+    "recorded_at": "2026-11-30T17:41:37.092556+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "mCxQwHEnD7s",
+    "title": "80% of day traders lose money",
+    "topic": "The 7 steps from saving to investing, in order",
+    "category": "income_and_career",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "parent": "cnq6gyNpsCk",
+    "recorded_at": "2026-11-30T17:41:39.578709+00:00"
   }
 ]
