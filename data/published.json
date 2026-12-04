@@ -910,5 +910,59 @@
     "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
     "parent": "cnq6gyNpsCk",
     "recorded_at": "2026-11-30T17:41:39.578709+00:00"
+  },
+  {
+    "kind": "long",
+    "video_id": "VSesb6wc05Q",
+    "title": "Index Funds vs Mutual Funds vs ETF (Which One Is the Best)",
+    "topic": "index funds vs mutual funds vs etf (which one is the best )",
+    "category": "investing_basics",
+    "format": "map: 'The N steps from X to Y' — a path in order, each step with its trigger number ('when you have 3 months of expenses saved, move to step 4')",
+    "duration": 374.533333,
+    "source": "demand",
+    "headline": "",
+    "query": "index funds vs mutual funds vs etf (which one is the best )",
+    "topic_kind": "map",
+    "recorded_at": "2026-12-04T06:35:38.391936+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "PpJzK3MiM0I",
+    "title": "Active funds lose to index funds 85%",
+    "topic": "index funds vs mutual funds vs etf (which one is the best )",
+    "category": "investing_basics",
+    "format": "map: 'The N steps from X to Y' — a path in order, each step with its trigger number ('when you have 3 months of expenses saved, move to step 4')",
+    "parent": "VSesb6wc05Q",
+    "recorded_at": "2026-12-04T06:35:42.034515+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "vgeYalRiyU8",
+    "title": "2% fee costs $12,000.",
+    "topic": "index funds vs mutual funds vs etf (which one is the best )",
+    "category": "investing_basics",
+    "format": "map: 'The N steps from X to Y' — a path in order, each step with its trigger number ('when you have 3 months of expenses saved, move to step 4')",
+    "parent": "VSesb6wc05Q",
+    "recorded_at": "2026-12-04T06:35:44.129417+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "2fhEjJB6SzQ",
+    "title": "ETFs trade all day while mutual funds wait.",
+    "topic": "index funds vs mutual funds vs etf (which one is the best )",
+    "category": "investing_basics",
+    "format": "map: 'The N steps from X to Y' — a path in order, each step with its trigger number ('when you have 3 months of expenses saved, move to step 4')",
+    "parent": "VSesb6wc05Q",
+    "recorded_at": "2026-12-04T06:35:46.847745+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "U727IBzReFI",
+    "title": "Robo-advisors charge 0.25% extra.",
+    "topic": "index funds vs mutual funds vs etf (which one is the best )",
+    "category": "investing_basics",
+    "format": "map: 'The N steps from X to Y' — a path in order, each step with its trigger number ('when you have 3 months of expenses saved, move to step 4')",
+    "parent": "VSesb6wc05Q",
+    "recorded_at": "2026-12-04T06:35:49.965926+00:00"
   }
 ]
