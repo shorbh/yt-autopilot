@@ -1,7 +1,7 @@
-# Weekly channel review — 2026-11-29
+# Weekly channel review — 2026-12-06
 
-**Watch hours (365d):** 7.0  →  3993 h to YPP threshold
-**Net subs (365d):** 2   **Views:** 1350
+**Watch hours (365d):** 7.2  →  3993 h to YPP threshold
+**Net subs (365d):** 2   **Views:** 1468
 
 ## Top videos (28d)
 
@@ -10,22 +10,23 @@
 | $1,000 deposit creates $10,000 in bank money | 77 | 77% | 0 |
 | Banks create money every time they issue loans | 49 | 32% | 0 |
 | The 10% reserve requirement explained simply | 40 | 24% | 0 |
+| Disability insurance replaces 60% of lost income | 40 | 58% | 0 |
 | Remittances face a brand-new 1% tax | 32 | 44% | 0 |
-| $1,450 a month builds a $500,000 fund | 19 | 108% | 0 |
+| Term life insurance costs $30 a month | 28 | 36% | 0 |
+| Health insurance caps your yearly debt at $9,000 | 21 | 79% | 0 |
 | Why bank money creation causes price inflation | 17 | 62% | 0 |
 | Overtime pay gets special tax relief | 14 | 93% | 0 |
-| Keeping savings while holding debt is a trap | 10 | 26% | 0 |
-| Fed rate pauses lock in your maximum borrowing | 10 | 114% | 0 |
-| Your savings rate stops while debt compounds dai | 9 | 100% | 0 |
+| Investing before $1,000 savings is a disaster | 12 | 41% | 0 |
 
 ## What the audience rewards
 
-- saving_and_budgeting: 1.49x
-- systems_and_history: 1.21x
-- debt_and_credit: 0.99x
-- big_life_money: 0.85x
-- investing_basics: 0.34x
-- mechanic: 1.17x · story: 0.93x · map: 0.92x  (story vs mechanic)
+- saving_and_budgeting: 2.06x
+- debt_and_credit: 1.46x
+- systems_and_history: 0.91x
+- money_psychology: 0.83x
+- big_life_money: 0.73x
+- investing_basics: 0.46x
+- mechanic: 1.49x · map: 0.84x · story: 0.80x  (story vs mechanic)
 
 **Target length next week:** 8 min (adaptive, floor 7 / cap 12)
 
@@ -33,7 +34,9 @@
 
 | Title | Channel (subs) | Views | Ratio | Length |
 |---|---|---|---|---|
-| Stop Saving For Retirement? Here&#39;s When it&#39;s Finally | Lena Armuth, CFP® (11,400) | 304,970 | 27x | 12 min |
-| This is How Much You Need in Your Pension to Retire at 57 | Hoxton Wealth (1,670) | 31,440 | 19x | 7 min |
+| Stop Saving For Retirement? Here&#39;s When it&#39;s Finally | Lena Armuth, CFP® (12,100) | 315,720 | 26x | 12 min |
+| Most People Retire On THIS Much | 40 North Finances (28,200) | 648,411 | 23x | 11 min |
+| This is How Much You Need in Your Pension to Retire at 57 | Hoxton Wealth (1,730) | 31,639 | 18x | 7 min |
+| 95% Of Americans Can&#39;t Ace This 8-Question Financial Tes | Your Financial Journey (2,690) | 28,886 | 11x | 15 min |
 
 Topic bank refilled with **10** new topics.

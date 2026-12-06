@@ -1,30 +1,31 @@
 {
   "category_scores": {
-    "debt_and_credit": 0.993,
-    "big_life_money": 0.852,
-    "systems_and_history": 1.208,
-    "saving_and_budgeting": 1.492,
-    "investing_basics": 0.341
+    "debt_and_credit": 1.461,
+    "big_life_money": 0.73,
+    "systems_and_history": 0.905,
+    "saving_and_budgeting": 2.062,
+    "investing_basics": 0.458,
+    "money_psychology": 0.827
   },
   "format_scores": {
-    "comparison: option A vs option B on cost, risk, time, tax; a clear decision rule at the end": 0.602,
-    "mistake autopsy: the 5 ways people get X wrong, ranked by how much money each costs": 1.459,
-    "then-and-now story: what X cost in a past decade vs today, adjusted for inflation and wages; what changed and why": 0.341,
-    "news-hook explainer: this week's event in the first sentence, then the timeless mechanism underneath with a worked example": 2.011,
-    "map: 'Every type of X explained' — 6-8 items in a sensible order, each with the ONE number that matters (cost, return, risk, limit), ending with which one a beginner should start with": 1.492,
-    "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation": 0.341,
-    "collapse story: how X went broke — the timeline, the decision that did it, and the household-finance lesson with numbers": 0.335,
-    "business story: how X actually makes its money — revenue lines, margins, who really pays; one calculation the viewer can repeat": 0.682,
-    "price story: why X costs what it costs — follow one dollar through the supply chain, with the numbers from the sources": 1.277
+    "comparison: option A vs option B on cost, risk, time, tax; a clear decision rule at the end": 0.809,
+    "mistake autopsy: the 5 ways people get X wrong, ranked by how much money each costs": 1.829,
+    "map: 'The N steps from X to Y' — a path in order, each step with its trigger number ('when you have 3 months of expenses saved, move to step 4')": 0.0,
+    "then-and-now story: what X cost in a past decade vs today, adjusted for inflation and wages; what changed and why": 0.459,
+    "news-hook explainer: this week's event in the first sentence, then the timeless mechanism underneath with a worked example": 0.0,
+    "map: 'Every type of X explained' — 6-8 items in a sensible order, each with the ONE number that matters (cost, return, risk, limit), ending with which one a beginner should start with": 1.444,
+    "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation": 0.458,
+    "business story: how X actually makes its money — revenue lines, margins, who really pays; one calculation the viewer can repeat": 0.917,
+    "price story: why X costs what it costs — follow one dollar through the supply chain, with the numbers from the sources": 1.809
   },
   "kind_scores": {
-    "mechanic": 1.173,
-    "story": 0.929,
-    "map": 0.917
+    "mechanic": 1.489,
+    "map": 0.837,
+    "story": 0.796
   },
-  "videos_scored": 10,
+  "videos_scored": 11,
   "retention": {},
   "script_hints": [],
   "target_minutes": 8.0,
-  "updated_at": "2026-11-29T13:56:30.558602+00:00"
+  "updated_at": "2026-12-06T14:09:27.446433+00:00"
 }

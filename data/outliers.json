@@ -82,11 +82,11 @@
     "channel": "Lena Armuth, CFP®",
     "published": "2026-09-20",
     "query": "how much to retire",
-    "views": 304970,
+    "views": 315720,
     "duration_s": 722,
-    "subs": 11400,
-    "ratio": 26.8,
-    "seen": "2026-11-29"
+    "subs": 12100,
+    "ratio": 26.1,
+    "seen": "2026-12-06"
   },
   {
     "video_id": "OUOsy37Wqxs",
@@ -95,11 +95,11 @@
     "channel": "40 North Finances",
     "published": "2026-10-10",
     "query": "how much to retire",
-    "views": 616913,
+    "views": 648411,
     "duration_s": 665,
-    "subs": 24900,
-    "ratio": 24.8,
-    "seen": "2026-11-22"
+    "subs": 28200,
+    "ratio": 23.0,
+    "seen": "2026-12-06"
   },
   {
     "video_id": "seed-steps",
@@ -112,19 +112,6 @@
     "published": "2023",
     "query": "manual playlist 'outlier'",
     "seen": "2026-10-05"
-  },
-  {
-    "video_id": "RMbY3f7bwRE",
-    "title": "This is How Much You Need in Your Pension to Retire at 57",
-    "channel_id": "UC3xGdMREooVRp-Q7A9C6etw",
-    "channel": "Hoxton Wealth",
-    "published": "2026-11-06",
-    "query": "how much to retire",
-    "views": 31440,
-    "duration_s": 423,
-    "subs": 1670,
-    "ratio": 18.8,
-    "seen": "2026-11-29"
   },
   {
     "video_id": "seed-funds",
@@ -150,6 +137,19 @@
     "subs": 1770,
     "ratio": 18.4,
     "seen": "2026-10-25"
+  },
+  {
+    "video_id": "RMbY3f7bwRE",
+    "title": "This is How Much You Need in Your Pension to Retire at 57",
+    "channel_id": "UC3xGdMREooVRp-Q7A9C6etw",
+    "channel": "Hoxton Wealth",
+    "published": "2026-11-06",
+    "query": "how much to retire",
+    "views": 31639,
+    "duration_s": 423,
+    "subs": 1730,
+    "ratio": 18.3,
+    "seen": "2026-12-06"
   },
   {
     "video_id": "cDaFbzBENSA",
@@ -202,6 +202,19 @@
     "subs": 33700,
     "ratio": 10.9,
     "seen": "2026-10-25"
+  },
+  {
+    "video_id": "HGrdcmy3T6k",
+    "title": "95% Of Americans Can&#39;t Ace This 8-Question Financial Test?!",
+    "channel_id": "UCdLSGLNQUH5x7rCQ_ZVgOdw",
+    "channel": "Your Financial Journey",
+    "published": "2026-12-01",
+    "query": "financial literacy",
+    "views": 28886,
+    "duration_s": 914,
+    "subs": 2690,
+    "ratio": 10.7,
+    "seen": "2026-12-06"
   },
   {
     "video_id": "seed-saving",
