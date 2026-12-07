@@ -964,5 +964,59 @@
     "format": "map: 'The N steps from X to Y' — a path in order, each step with its trigger number ('when you have 3 months of expenses saved, move to step 4')",
     "parent": "VSesb6wc05Q",
     "recorded_at": "2026-12-04T06:35:49.965926+00:00"
+  },
+  {
+    "kind": "long",
+    "video_id": "g1QrVjM8wMo",
+    "title": "Types of Retirement Accounts Explained",
+    "topic": "types of retirement accounts explained",
+    "category": "investing_basics",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "duration": 621.7,
+    "source": "demand",
+    "headline": "",
+    "query": "types of retirement accounts explained",
+    "topic_kind": "map",
+    "recorded_at": "2026-12-07T18:11:57.978622+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "qaTD1yuXveI",
+    "title": "Your 401k match is free money",
+    "topic": "types of retirement accounts explained",
+    "category": "investing_basics",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "parent": "g1QrVjM8wMo",
+    "recorded_at": "2026-12-07T18:12:01.456600+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "7kYz55ePntk",
+    "title": "A Roth IRA makes millions tax-free",
+    "topic": "types of retirement accounts explained",
+    "category": "investing_basics",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "parent": "g1QrVjM8wMo",
+    "recorded_at": "2026-12-07T18:12:04.652625+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "uK5RIU7uf8M",
+    "title": "The HSA is a secret account",
+    "topic": "types of retirement accounts explained",
+    "category": "investing_basics",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "parent": "g1QrVjM8wMo",
+    "recorded_at": "2026-12-07T18:12:06.816992+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "9MF5NFHBtJs",
+    "title": "Solo 401k limits reach sixty-nine thousand",
+    "topic": "types of retirement accounts explained",
+    "category": "investing_basics",
+    "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
+    "parent": "g1QrVjM8wMo",
+    "recorded_at": "2026-12-07T18:12:09.619934+00:00"
   }
 ]
