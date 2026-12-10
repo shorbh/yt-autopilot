@@ -1018,5 +1018,59 @@
     "format": "map: 'A vs B vs C vs D' — the same 4 criteria applied to each option (cost, risk, liquidity, tax), then a one-line decision rule per life situation",
     "parent": "g1QrVjM8wMo",
     "recorded_at": "2026-12-07T18:12:09.619934+00:00"
+  },
+  {
+    "kind": "long",
+    "video_id": "aX3gSeWwzQU",
+    "title": "Is It Better to Pay Off Debt or Invest Your Money?",
+    "topic": "is it better to pay off debt or invest",
+    "category": "debt_and_credit",
+    "format": "mistake autopsy: the 5 ways people get X wrong, ranked by how much money each costs",
+    "duration": 481.2,
+    "source": "demand",
+    "headline": "",
+    "query": "is it better to pay off debt or invest",
+    "topic_kind": "mechanic",
+    "recorded_at": "2026-12-10T21:37:37.161616+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "xSqu_pP-vqY",
+    "title": "Credit card interest destroys 20% instantly",
+    "topic": "is it better to pay off debt or invest",
+    "category": "debt_and_credit",
+    "format": "mistake autopsy: the 5 ways people get X wrong, ranked by how much money each costs",
+    "parent": "aX3gSeWwzQU",
+    "recorded_at": "2026-12-10T21:37:39.969707+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "nVtnE1fHK54",
+    "title": "Skipping your employer match is burning free mon",
+    "topic": "is it better to pay off debt or invest",
+    "category": "debt_and_credit",
+    "format": "mistake autopsy: the 5 ways people get X wrong, ranked by how much money each costs",
+    "parent": "aX3gSeWwzQU",
+    "recorded_at": "2026-12-10T21:37:42.373135+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "70qu7MOyCkM",
+    "title": "Low interest debt makes you richer invested",
+    "topic": "is it better to pay off debt or invest",
+    "category": "debt_and_credit",
+    "format": "mistake autopsy: the 5 ways people get X wrong, ranked by how much money each costs",
+    "parent": "aX3gSeWwzQU",
+    "recorded_at": "2026-12-10T21:37:44.404239+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "ENgBbAQQoVM",
+    "title": "The 7% rule decides your money",
+    "topic": "is it better to pay off debt or invest",
+    "category": "debt_and_credit",
+    "format": "mistake autopsy: the 5 ways people get X wrong, ranked by how much money each costs",
+    "parent": "aX3gSeWwzQU",
+    "recorded_at": "2026-12-10T21:37:46.650932+00:00"
   }
 ]
