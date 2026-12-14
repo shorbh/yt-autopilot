@@ -1072,5 +1072,59 @@
     "format": "mistake autopsy: the 5 ways people get X wrong, ranked by how much money each costs",
     "parent": "aX3gSeWwzQU",
     "recorded_at": "2026-12-10T21:37:46.650932+00:00"
+  },
+  {
+    "kind": "long",
+    "video_id": "NfYOfNiBxpM",
+    "title": "How Much Do I Need to Retire at 50?",
+    "topic": "how much do i need to retire at 50",
+    "category": "big_life_money",
+    "format": "explainer: how X actually works, step by step, with one worked numeric example",
+    "duration": 483.2,
+    "source": "demand",
+    "headline": "",
+    "query": "how much do i need to retire at 50",
+    "topic_kind": "mechanic",
+    "recorded_at": "2026-12-14T23:52:08.717214+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "K5Q4i0L_ldg",
+    "title": "Retiring at 50 costs $1,420,000",
+    "topic": "how much do i need to retire at 50",
+    "category": "big_life_money",
+    "format": "explainer: how X actually works, step by step, with one worked numeric example",
+    "parent": "NfYOfNiBxpM",
+    "recorded_at": "2026-12-14T23:52:11.299716+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "PlZd5mAYFUY",
+    "title": "The 4% rule breaks at 50",
+    "topic": "how much do i need to retire at 50",
+    "category": "big_life_money",
+    "format": "explainer: how X actually works, step by step, with one worked numeric example",
+    "parent": "NfYOfNiBxpM",
+    "recorded_at": "2026-12-14T23:52:13.522848+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "tWPHbIrP_as",
+    "title": "Save $1,850 a month for 20 years",
+    "topic": "how much do i need to retire at 50",
+    "category": "big_life_money",
+    "format": "explainer: how X actually works, step by step, with one worked numeric example",
+    "parent": "NfYOfNiBxpM",
+    "recorded_at": "2026-12-14T23:52:16.192733+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "4bgxo-FADQo",
+    "title": "Private health insurance ruins early retirement",
+    "topic": "how much do i need to retire at 50",
+    "category": "big_life_money",
+    "format": "explainer: how X actually works, step by step, with one worked numeric example",
+    "parent": "NfYOfNiBxpM",
+    "recorded_at": "2026-12-14T23:52:18.447224+00:00"
   }
 ]
