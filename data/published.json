@@ -1126,5 +1126,59 @@
     "format": "explainer: how X actually works, step by step, with one worked numeric example",
     "parent": "NfYOfNiBxpM",
     "recorded_at": "2026-12-14T23:52:18.447224+00:00"
+  },
+  {
+    "kind": "long",
+    "video_id": "oEyiszrnfZY",
+    "title": "How Does Venmo Make Money? the Hidden Business Model?",
+    "topic": "how does venmo make money",
+    "category": "systems_and_history",
+    "format": "then-and-now story: what X cost in a past decade vs today, adjusted for inflation and wages; what changed and why",
+    "duration": 434.766667,
+    "source": "demand",
+    "headline": "",
+    "query": "how does venmo make money",
+    "topic_kind": "story",
+    "recorded_at": "2026-12-17T12:06:56.569753+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "Lgc2Cv86Gns",
+    "title": "Venmo handled $230,000,000,000 in 2021",
+    "topic": "how does venmo make money",
+    "category": "systems_and_history",
+    "format": "then-and-now story: what X cost in a past decade vs today, adjusted for inflation and wages; what changed and why",
+    "parent": "oEyiszrnfZY",
+    "recorded_at": "2026-12-17T12:06:58.918492+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "X_-Div2Y39g",
+    "title": "Instant transfers cost you 1.5%",
+    "topic": "how does venmo make money",
+    "category": "systems_and_history",
+    "format": "then-and-now story: what X cost in a past decade vs today, adjusted for inflation and wages; what changed and why",
+    "parent": "oEyiszrnfZY",
+    "recorded_at": "2026-12-17T12:07:00.808911+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "zCca6ZgZ3r0",
+    "title": "Merchants pay 1.9% per transaction",
+    "topic": "how does venmo make money",
+    "category": "systems_and_history",
+    "format": "then-and-now story: what X cost in a past decade vs today, adjusted for inflation and wages; what changed and why",
+    "parent": "oEyiszrnfZY",
+    "recorded_at": "2026-12-17T12:07:02.752038+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "ORxoOiVobHY",
+    "title": "Your public feed exposed your life",
+    "topic": "how does venmo make money",
+    "category": "systems_and_history",
+    "format": "then-and-now story: what X cost in a past decade vs today, adjusted for inflation and wages; what changed and why",
+    "parent": "oEyiszrnfZY",
+    "recorded_at": "2026-12-17T12:07:04.523588+00:00"
   }
 ]
