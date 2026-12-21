@@ -1180,5 +1180,59 @@
     "format": "then-and-now story: what X cost in a past decade vs today, adjusted for inflation and wages; what changed and why",
     "parent": "oEyiszrnfZY",
     "recorded_at": "2026-12-17T12:07:04.523588+00:00"
+  },
+  {
+    "kind": "long",
+    "video_id": "Pq9Y2uTvgpI",
+    "title": "Every Type of Bank Account Explained for Beginners",
+    "topic": "Every type of bank account explained and which one your money should be in",
+    "category": "systems_and_history",
+    "format": "map: 'Every type of X explained' — 6-8 items in a sensible order, each with the ONE number that matters (cost, return, risk, limit), ending with which one a beginner should start with",
+    "duration": 435.9,
+    "source": "map",
+    "headline": "",
+    "query": "",
+    "topic_kind": "map",
+    "recorded_at": "2026-12-21T13:46:44.797695+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "JDbzrYUGTEw",
+    "title": "Traditional savings pay 0.01% interest",
+    "topic": "Every type of bank account explained and which one your money should be in",
+    "category": "systems_and_history",
+    "format": "map: 'Every type of X explained' — 6-8 items in a sensible order, each with the ONE number that matters (cost, return, risk, limit), ending with which one a beginner should start with",
+    "parent": "Pq9Y2uTvgpI",
+    "recorded_at": "2026-12-21T13:46:48.145863+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "u9NSrJcrXHE",
+    "title": "Checking accounts can cost $144 yearly",
+    "topic": "Every type of bank account explained and which one your money should be in",
+    "category": "systems_and_history",
+    "format": "map: 'Every type of X explained' — 6-8 items in a sensible order, each with the ONE number that matters (cost, return, risk, limit), ending with which one a beginner should start with",
+    "parent": "Pq9Y2uTvgpI",
+    "recorded_at": "2026-12-21T13:46:50.128643+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "rDAl_AKfTFQ",
+    "title": "CD penalties can wipe out interest",
+    "topic": "Every type of bank account explained and which one your money should be in",
+    "category": "systems_and_history",
+    "format": "map: 'Every type of X explained' — 6-8 items in a sensible order, each with the ONE number that matters (cost, return, risk, limit), ending with which one a beginner should start with",
+    "parent": "Pq9Y2uTvgpI",
+    "recorded_at": "2026-12-21T13:46:52.491691+00:00"
+  },
+  {
+    "kind": "short",
+    "video_id": "V7jhffJ_bhM",
+    "title": "Business accounts protect personal assets",
+    "topic": "Every type of bank account explained and which one your money should be in",
+    "category": "systems_and_history",
+    "format": "map: 'Every type of X explained' — 6-8 items in a sensible order, each with the ONE number that matters (cost, return, risk, limit), ending with which one a beginner should start with",
+    "parent": "Pq9Y2uTvgpI",
+    "recorded_at": "2026-12-21T13:46:54.162753+00:00"
   }
 ]
